@@ -1,0 +1,18 @@
+{
+  "workerInfo": [
+    { "serviceName": "全体",   "workerStatus": "稼働中", "lastConnection": "",    "workerCount": 13776 },
+    { "serviceName": "全体",   "workerStatus": "準備中", "lastConnection": "",    "workerCount": 684 },
+    { "serviceName": "全体",   "workerStatus": "停止中", "lastConnection": "",    "workerCount": 138 },
+    { "serviceName": "年間購入", "workerStatus": "稼働中", "lastConnection": "有り", "workerCount": 12835 },
+    { "serviceName": "年間購入", "workerStatus": "準備中", "lastConnection": "有り", "workerCount": 50 },
+    { "serviceName": "月間購入", "workerStatus": "稼働中", "lastConnection": "有り", "workerCount": 1 },
+    { "serviceName": "送付",   "workerStatus": "稼働中", "lastConnection": "有り", "workerCount": 938 },
+    { "serviceName": "送付",   "workerStatus": "稼働中", "lastConnection": "有り", "workerCount": 938 },
+    { "serviceName": "送付",   "workerStatus": "稼働中", "lastConnection": "有り", "workerCount": 938 },
+    { "serviceName": "送付",   "workerStatus": "稼働中", "lastConnection": "有り", "workerCount": 938 },
+    { "serviceName": "送付",   "workerStatus": "稼働中", "lastConnection": "有り", "workerCount": 938 },
+    { "serviceName": "送付",   "workerStatus": "稼働中", "lastConnection": "有り", "workerCount": 938 },
+    { "serviceName": "送付",   "workerStatus": "稼働中", "lastConnection": "有り", "workerCount": 938 }
+  ],
+  "summaryTitle": "未出荷ワーカー"
+}

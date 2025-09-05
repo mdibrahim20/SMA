@@ -1,0 +1,121 @@
+[
+  {
+    "id": "1",
+    "service": "全体 shirushi",
+    "status": "稼働中 50%",
+    "communication": "internet",
+    "count": 14479
+  },
+  {
+    "id": "2",
+    "service": "全体",
+    "status": "準備中",
+    "communication": "",
+    "count": 54
+  },
+  {
+    "id": "3",
+    "service": "全体",
+    "status": "停止中",
+    "communication": "",
+    "count": 141
+  },
+  {
+    "id": "4",
+    "service": "年間預入",
+    "status": "稼働中",
+    "communication": "有り",
+    "count": 2154
+  },
+  {
+    "id": "5",
+    "service": "年間預入",
+    "status": "稼働中",
+    "communication": "無し",
+    "count": 107700
+  },
+  {
+    "id": "6",
+    "service": "internet",
+    "status": "none",
+    "communication": "none",
+    "count": 0
+  },
+  {
+    "id": "7",
+    "service": "xcxcv",
+    "status": "xcxcv",
+    "communication": "cxvxcv",
+    "count": 11111
+  },
+  {
+    "id": "14",
+    "service": "SDFSDFSDFSDFSDFSDF",
+    "status": "稼働中",
+    "communication": "internet",
+    "count": 123456789
+  },
+  {
+    "id": "15",
+    "service": "SDF",
+    "status": "準備中",
+    "communication": "",
+    "count": 3
+  },
+  {
+    "id": "16",
+    "service": "ASDASD",
+    "status": "稼働中",
+    "communication": "無し",
+    "count": 123
+  },
+  {
+    "id": "17",
+    "service": "HELLO",
+    "status": "停止中",
+    "communication": "none",
+    "count": 123
+  },
+  {
+    "id": "18",
+    "service": "HELLO",
+    "status": "停止中",
+    "communication": "none",
+    "count": 123
+  },
+  {
+    "id": "19",
+    "service": "asd",
+    "status": "稼働中",
+    "communication": "無し",
+    "count": 2323
+  },
+  {
+    "id": "20",
+    "service": "awww",
+    "status": "停止中",
+    "communication": "internet",
+    "count": 2345
+  },
+  {
+    "id": "21",
+    "service": "asdasd",
+    "status": "準備中",
+    "communication": "internet",
+    "count": 11111
+  },
+  {
+    "id": "22",
+    "service": "reer",
+    "status": "none",
+    "communication": "無し",
+    "count": 1212
+  },
+  {
+    "id": "23",
+    "service": "",
+    "status": "",
+    "communication": "",
+    "count": 0
+  }
+]

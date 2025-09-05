@@ -1,0 +1,21 @@
+{
+  "licenses": [
+    { "remainingDays": 6,  "customerId": 5912, "customerName": "しるしサンプル用" },
+    { "remainingDays": 7,  "customerId": 5912, "customerName": "しるしサンプル用" },
+    { "remainingDays": 8,  "customerId": 5912, "customerName": "しるしサンプル用" },
+    { "remainingDays": 9,  "customerId": 5912, "customerName": "しるしサンプル用" },
+    { "remainingDays": 27, "customerId": 5912, "customerName": "しるしサンプル用" },
+    { "remainingDays": 28, "customerId": 5912, "customerName": "しるしサンプル用" },
+    { "remainingDays": 64, "customerId": 5,    "customerName": "KBI合同会社" },
+    { "remainingDays": 64, "customerId": 8,    "customerName": "SRS SG PTE LTD" },
+    { "remainingDays": 64, "customerId": 11,   "customerName": "WizL合同会社" },
+    { "remainingDays": 64, "customerId": 15,   "customerName": "株式会社リベラ・ゲーミング・オペレーションズ" },
+    { "remainingDays": 64, "customerId": 15,   "customerName": "株式会社リベラ・ゲーミング・オペレーションズ" },
+    { "remainingDays": 64, "customerId": 15,   "customerName": "株式会社リベラ・ゲーミング・オペレーションズ" },
+    { "remainingDays": 64, "customerId": 15,   "customerName": "株式会社リベラ・ゲーミング・オペレーションズ" },
+    { "remainingDays": 64, "customerId": 15,   "customerName": "株式会社リベラ・ゲーミング・オペレーションズ" },
+    { "remainingDays": 64, "customerId": 15,   "customerName": "株式会社リベラ・ゲーミング・オペレーションズ" },
+    { "remainingDays": 64, "customerId": 15,   "customerName": "株式会社リベラ・ゲーミング・オペレーションズ" },
+    { "remainingDays": 64, "customerId": 15,   "customerName": "株式会社リベラ・ゲーミング・オペレーションズ" }
+  ]
+}
